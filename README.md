@@ -1,0 +1,2 @@
+# wolk-privacy
+Privacybeleid WOLK
